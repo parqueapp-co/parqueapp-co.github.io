@@ -1,439 +1,575 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CO">
 
 <head>
-    <meta name="generator" content="Hugo 0.48" />
     <meta charset="utf-8">
-    <meta name="robots" content="index, follow">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    
-    <!-- Title optimizado con palabras clave naturales -->
-    <title>ParqueApp - Programa de Parqueadero | Software para Estacionamiento Colombia</title>
-    
-    <!-- Meta description optimizada con lenguaje natural -->
-    <meta name="description" content="ParqueApp es el mejor programa de parqueadero para Colombia. Sistema completo para gestión de estacionamiento, control de parqueos, reserva de parqueadero y administración vehicular. App para parquear fácil y seguro. Demo gratis ✅">
-    
-    <!-- Keywords expandidas con variaciones naturales -->
-    <meta name="keywords" content="parqueadero, programa de parqueadero, aplicativo de parqueadero, sistema de parqueadero, software de parqueadero, aplicación para parquear, gestión de parqueadero, control de parqueadero, administración de parqueadero, reserva de parqueadero, app para estacionamiento, estacionamiento inteligente, aplicación para parqueos, parquear cerca, ubicación de parqueadero, software estacionamiento, programa para parqueos, aplicativo vehicular, sistema control vehicular, app parquear auto, gestión estacionamientos, administrar parqueadero, control entrada salida, programa facturación parqueadero, software tarifas parqueadero, aplicación cobro parqueadero, sistema reportes parqueadero, Popayán, Cauca, Colombia, Bogotá, Medellín, Cali, parqueadero automático, parqueadero digital, parqueadero online, estacionamiento público, parqueadero privado, zona de parqueo, espacio para parquear, lugar para estacionar">
-    
-    <!-- Meta adicionales para SEO -->
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <title>Software de Parqueadero con Facturación Electrónica | ParqueApp Colombia</title>
+    <meta name="description" content="ParqueApp es el software de parqueadero para Colombia con facturación electrónica DIAN incluida. Control de entradas y salidas, tarifas, reportes y cobro. Planes desde $49.900 al mes. Demo gratis.">
+    <meta name="keywords" content="software de parqueadero, programa de parqueadero, facturación electrónica parqueadero, factura electrónica DIAN parqueadero, sistema de parqueadero Colombia, control de parqueadero, software estacionamiento, tarifas parqueadero, Popayán">
     <meta name="author" content="ParqueApp">
-    <meta name="revisit-after" content="7 days">
     <meta name="language" content="es">
-    <meta name="distribution" content="global">
-    <meta name="rating" content="general">
-    
-    <!-- Geo targeting expandido -->
+
+    <!-- Geo targeting -->
     <meta name="geo.region" content="CO-CAU">
     <meta name="geo.placename" content="Popayán, Cauca, Colombia">
     <meta name="geo.position" content="2.4448143;-76.6147395">
     <meta name="ICBM" content="2.4448143, -76.6147395">
-    
-    <!-- Open Graph optimizado con palabras clave naturales -->
-    <meta property="og:title" content="ParqueApp - Programa de Parqueadero y Software para Estacionamiento">
-    <meta property="og:url" content="https://www.parqueapp.com">
-    <meta property="og:description" content="El mejor programa de parqueadero para Colombia. Sistema completo de gestión de estacionamiento, control de parqueos y administración vehicular. App para parquear fácil y seguro.">
-    <meta property="og:site_name" content="ParqueApp - Software Parqueaderos Colombia">
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://www.parqueapp.com/images/parqueapp-og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
     <meta property="og:locale" content="es_CO">
-    
-    <!-- Twitter Cards optimizado -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ParqueApp - Programa de Parqueadero Colombia">
-    <meta name="twitter:description" content="Software completo para gestión de parqueadero. Control vehicular, reserva de estacionamiento y administración de parqueos.">
-    <meta name="twitter:image" content="https://www.parqueapp.com/images/parqueapp-twitter-card.jpg">
-    
-    <!-- Schema.org structured data optimizado -->
+    <meta property="og:site_name" content="ParqueApp">
+    <meta property="og:url" content="https://parqueapp.com/">
+    <meta property="og:title" content="ParqueApp: software de parqueadero con facturación electrónica">
+    <meta property="og:description" content="Controla tu parqueadero y emite factura electrónica validada por la DIAN desde el mismo sistema. Planes desde $49.900 al mes.">
+    <meta property="og:image" content="https://parqueapp.com/images/parqueapp.png">
+    <meta property="og:image:width" content="439">
+    <meta property="og:image:height" content="362">
+    <meta property="og:image:alt" content="ParqueApp, software de parqueadero con facturación electrónica">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="ParqueApp: software de parqueadero con facturación electrónica">
+    <meta name="twitter:description" content="Control de parqueadero y factura electrónica DIAN en un solo sistema. Planes desde $49.900 al mes.">
+    <meta name="twitter:image" content="https://parqueapp.com/images/parqueapp.png">
+
+    <link rel="canonical" href="https://parqueapp.com/">
+    <link rel="icon" href="./images/parqueapp.ico" type="image/x-icon">
+
+    <!-- Datos estructurados: software y precios -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "ParqueApp - Programa de Parqueadero",
-        "description": "Software completo para gestión y administración de parqueaderos en Colombia. Sistema de control vehicular, reserva de estacionamiento, facturación y reportes para parqueos públicos y privados.",
-        "url": "https://www.parqueapp.com",
+        "name": "ParqueApp",
+        "description": "Software en la nube para administrar parqueaderos en Colombia: control de entradas y salidas, tarifas, reportes y facturación electrónica validada por la DIAN.",
+        "url": "https://parqueapp.com/",
+        "image": "https://parqueapp.com/images/parqueapp.png",
         "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web Browser",
-        "keywords": "parqueadero, programa de parqueadero, software estacionamiento, gestión parqueos, control vehicular, reserva parqueadero, administración estacionamiento",
+        "operatingSystem": "Web",
+        "inLanguage": "es-CO",
+        "featureList": [
+            "Control de entradas y salidas de vehículos",
+            "Tarifas por hora, fracción, día y estadía prolongada",
+            "Facturación electrónica validada por la DIAN",
+            "Envío de la factura por correo y descarga en PDF",
+            "Reportes por fechas",
+            "Convenios y códigos promocionales"
+        ],
         "offers": {
-            "@type": "Offer",
-            "price": "500000",
+            "@type": "AggregateOffer",
             "priceCurrency": "COP",
-            "billingDuration": "P1M"
+            "lowPrice": "49900",
+            "highPrice": "269900",
+            "offerCount": "5",
+            "url": "https://parqueapp.com/#precios"
         },
-        "provider": {
-            "@type": "Organization",
-            "name": "ParqueApp Colombia",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Popayán",
-                "addressRegion": "Cauca",
-                "addressCountry": "CO"
-            }
+        "provider": { "@id": "https://parqueapp.com/#organizacion" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://parqueapp.com/#organizacion",
+        "name": "ParqueApp",
+        "url": "https://parqueapp.com/",
+        "logo": "https://parqueapp.com/images/parqueapp.png",
+        "email": "info@parqueapp.com",
+        "telephone": "+573123784741",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Popayán",
+            "addressRegion": "Cauca",
+            "addressCountry": "CO"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "ventas y soporte",
+            "email": "info@parqueapp.com",
+            "telephone": "+573123784741",
+            "areaServed": "CO",
+            "availableLanguage": "es"
         }
     }
     </script>
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.parqueapp.com">
-    
-    <!-- Favicon y Apple Touch Icon -->
-    <link rel="icon" href="./images/parqueapp.ico" type="image/x-icon">
-    <link rel="shortcut icon" href="./images/parqueapp.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" sizes="180x180" href="./images/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon-16x16.png">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:200,400,700" rel="stylesheet">
-    <link rel="stylesheet" href="./css/styles.css"> 
-    <link rel="stylesheet" href="./css/normalize.css"> 
-
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "¿Mi parqueadero está obligado a facturar electrónicamente?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Depende de tu régimen y de tu situación tributaria. Consúltalo con tu contador. ParqueApp te da la herramienta para emitir factura electrónica cuando la necesites."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "¿Qué cuenta como un documento de facturación electrónica?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Cada factura electrónica que emites cuenta como un documento. Los planes con facturación electrónica incluyen 300, 1.000 o 3.000 documentos al mes."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "¿Qué pasa si emito más documentos de los que incluye mi plan?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Cada documento adicional cuesta $80 COP. También puedes pasar a un plan con más documentos."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "¿Hay límite de vehículos, entradas o salidas?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Los vehículos, las entradas y las salidas son ilimitados en todos los planes. Solo se limitan los documentos de facturación electrónica."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "¿Cuánto ahorro con el plan anual?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "El plan anual equivale a 10 meses: pagas 10 y usas 12, un descuento de 16,7 %."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "¿Necesito instalar algo?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. ParqueApp funciona en la nube desde el navegador, en computador, tablet o celular."
+                }
+            }
+        ]
+    }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/styles.css">
 </head>
-<body>
-    <header class="header">
-        <nav class="appbar-container" aria-label="Navegación principal">
 
-            <button 
-                class="menu-toggle"
-                aria-label="Abrir menú"
-                aria-expanded="false"
-            >
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+        <nav class="nav" aria-label="Navegación principal">
+            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <img 
-                src="./images/ParqueApp styling.png"
-                alt="ParqueApp software de parqueaderos en Colombia"
-                class="appbar-logo"
-            />
+            <a href="#inicio" class="nav-logo">
+                <img src="./images/ParqueApp styling.png" alt="ParqueApp" width="822" height="264">
+            </a>
 
-            <ul class="appbar-menu">
-                <li><a href="#inicio">Inicio</a></li>
+            <ul class="nav-menu" id="menu">
                 <li><a href="#solucion">Solución</a></li>
+                <li><a href="#facturacion-electronica">Facturación electrónica</a></li>
                 <li><a href="#precios">Precios</a></li>
-                <li><a href="#nosotros">Sobre nosotros</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
                 <li><a href="#contacto">Contacto</a></li>
-                <a class="btn btn-primary btn-hire-me" href="https://parqueapp.app" target="_blank" rel="noopener">Acceder</a>
+                <li><a class="nav-cta" href="https://parqueapp.app" target="_blank" rel="noopener">Acceder</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="main" id="inicio">
-        <section class="section">
-            <article class="welcome-article">
-                <div class="welcome-info">
-                    <h1>ParqueApp Software para Parqueaderos - Gestión Completa</h1>
+    <main id="contenido">
 
+        <!-- Inicio -->
+        <section class="hero" id="inicio">
+            <div class="hero-inner">
+                <div class="hero-text">
+                    <h1>Software de parqueadero con facturación electrónica</h1>
                     <p>
-                        ParqueApp es un software de parqueadero inteligente para la gestión de
-                        estacionamientos públicos y privados. Integra control vehicular,
-                        reservas de parqueadero, facturación automática y disponibilidad en
-                        tiempo real, con implementación rápida y sin instalaciones complejas
-                        en todo Colombia.
+                        Controla entradas, salidas y cobros, y emite factura electrónica validada por la
+                        DIAN desde el mismo sistema. En la nube, sin instalaciones y con vehículos ilimitados
+                        en todos los planes.
                     </p>
-
-                    <a 
-                        href="https://api.whatsapp.com/send?phone=573123784741&text=Hola,%20me%20interesa%20el%20Control%20Vehicular%20y%20Gestión%20de%20Parqueos%20de%20ParqueApp.%20¿Podrían%20mostrarme%20una%20demo?" 
-                        rel="noopener" 
-                        target="_blank"
-                        class="welcome-demo-btn"
-                        role="button"
-                        aria-label="Solicitar demostración gratuita de ParqueApp"
-                    >
-                        Solicitar demo gratis
-                    </a>
+                    <div class="hero-actions">
+                        <a class="btn btn-light"
+                            href="https://api.whatsapp.com/send?phone=573123784741&text=Hola%2C%20quiero%20una%20demo%20gratis%20de%20ParqueApp.%20%C2%BFPodr%C3%ADan%20mostr%C3%A1rmela%3F"
+                            target="_blank" rel="noopener">Solicitar demo gratis</a>
+                        <a class="link-light" href="#precios">Ver precios desde $49.900</a>
+                    </div>
                 </div>
-
-                <img 
-                    src="./images/parqueapp.png" 
-                    alt="Plataforma ParqueApp para gestión de estacionamientos" 
-                    class="welcome-banner"
-                />
-            </article>
+                <img class="hero-image" src="./images/parqueapp.png" width="439" height="362"
+                    alt="ParqueApp, software de parqueadero con facturación electrónica">
+            </div>
         </section>
-    </main>
 
-    <main class="main-solucion" id="solucion">
-        <section class="section solution-section">
-            <article class="solution-article">
-
-                <header class="solution-header">
-                    <h2 class="solution-title">
-                        Funcionalidades del Software de Parqueaderos ParqueApp
-                    </h2>
-                    <p class="solution-subtitle">
-                        Sistema completo de gestión vehicular y control de estacionamientos
-                        para parqueaderos públicos y privados en Colombia.
+        <!-- Solución -->
+        <section class="block" id="solucion">
+            <div class="block-inner">
+                <header class="block-head">
+                    <p class="eyebrow">Solución</p>
+                    <h2>Todo lo que necesita tu parqueadero, en un solo programa</h2>
+                    <p class="lead">
+                        Un sistema completo para parqueaderos públicos y privados en Colombia, pensado
+                        para quien administra el día a día sin tiempo para sistemas complicados.
                     </p>
                 </header>
 
-                <div class="solution-features">
-
-                    <div class="solution-feature">
-                        <img 
-                            src="images/what-we-do.svg"
-                            alt="Gestión de vehículos y parqueaderos"
-                            class="solution-icon"
-                        >
-                        <h3>Gestión de vehículos y parqueos</h3>
+                <div class="rows">
+                    <article class="row">
+                        <h3>Control de vehículos</h3>
                         <p>
-                            Registro automatizado de entradas y salidas, control de placas,
-                            cálculo de tarifas por hora, fracción o mensualidad y
-                            administración eficiente de parqueaderos públicos y privados.
+                            Registro de entradas y salidas, control de placas, mensualidades y estadías
+                            prolongadas. Los vehículos, entradas y salidas son ilimitados en todos los planes.
                         </p>
-                    </div>
-
-                    <div class="solution-feature">
-                        <img 
-                            src="images/what-we-do-2.svg"
-                            alt="Facturación y cobro de estacionamiento"
-                            class="solution-icon"
-                        >
-                        <h3>Facturación y cobro de estacionamiento</h3>
+                    </article>
+                    <article class="row">
+                        <h3>Tarifas y cobro</h3>
                         <p>
-                            Facturación automática con recibos personalizables, control de
-                            tarifas, registro de pagos y envío de comprobantes por WhatsApp
-                            o correo electrónico.
+                            Tarifas por hora, fracción, día o mensualidad, horarios diurno y nocturno,
+                            convenios y códigos promocionales. Tiquetes con código de barras y redondeo del total.
                         </p>
-                    </div>
-
-                    <div class="solution-feature">
-                        <img 
-                            src="images/what-we-do-3.svg"
-                            alt="Reportes financieros de parqueaderos"
-                            class="solution-icon"
-                        >
-                        <h3>Reportes y análisis financiero</h3>
+                    </article>
+                    <article class="row">
+                        <h3>Reportes</h3>
                         <p>
-                            Panel con métricas en tiempo real: ingresos, ocupación,
-                            trazabilidad por vehículo y reportes detallados para
-                            auditoría y control administrativo.
+                            Ingresos, ocupación y trazabilidad por vehículo, con reportes por fechas para
+                            tu control administrativo y tu contador.
                         </p>
-                    </div>
-                </div>
-                <a 
-                    href="https://api.whatsapp.com/send?phone=573123784741&text=Hola,%20me%20interesa%20el%20Control%20Vehicular%20y%20Gestión%20de%20Parqueos%20de%20ParqueApp.%20¿Podrían%20darme%20más%20información?" 
-                    rel="noopener" 
-                    target="_blank"
-                    class="info-btn"
-                    role="button"
-                    aria-label="Solicitar demostración gratuita de ParqueApp"
-                >
-                    QUIERO SABER MÁS
-                </a>
-
-                <div>
-                    <h3 class="solution-extra-title">
-                        🚀 Próximamente en ParqueApp
-                    </h3>
-                    <p class="solution-extra-subtitle">
-                        Estas funcionalidades estarán disponibles próximamente para todos nuestros usuarios
-                    </p>
-                </div>
-                <div class="solution-features">
-                    <div class="solution-feature">
-                        <h3>ParqueApp Reservas</h3>
+                    </article>
+                    <article class="row">
+                        <h3>Facturación electrónica</h3>
                         <p>
-                            Gestiona reservas para empresas privadas con gestión de reservas
+                            Emite la factura electrónica de un cobro en segundos y envíala al cliente.
+                            <a href="#facturacion-electronica">Ver cómo funciona</a>.
                         </p>
-                    </div>
-
-                    <div class="solution-feature">
-                        <h3>📱 App Móvil</h3>
-                        <p>
-                            Control remoto desde tu teléfono
-                        </p>
-                    </div>
-                </div>
-            </article>
-        </section>
-    </main>
-
-
-    <main class="main-price" id="precios">
-        <section class="price-section">
-            <article class="price-article">
-
-                <header class="price-header">
-                    <h2 class="price-title">
-                        Precios del Software de Parqueaderos ParqueApp
-                    </h2>
-
-                    <p class="price-subtitle">
-                        Plan flexible de gestión de estacionamientos sin costos ocultos
-                        ni permanencia mínima.
-                    </p>
-
-                    <ul class="price-highlights">
-                        <li>Sin costos ocultos</li>
-                        <li>Sin permanencia mínima</li>
-                        <li>Para parqueaderos pequeños, medianos y grandes</li>
-                    </ul>
-                </header>
-
-                <div class="price-table-wrapper">
-                    <table class="price-table">
-                        <thead>
-                            <tr>
-                                <th>Frecuencia</th>
-                                <th>Plan</th>
-                                <th>Descuento</th>
-                                <th>Costo</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Mensual</td>
-                                <td>Básico</td>
-                                <td>0%</td>
-                                <td><strong>$60.000 COP</strong></td>
-                            </tr>
-                            <tr class="price-highlight">
-                                <td>Anual</td>
-                                <td>Básico</td>
-                                <td>20%</td>
-                                <td><strong>$600.000 COP</strong></td>
-                            </tr>
-                        </tbody>
-                    </table>
+                    </article>
                 </div>
 
-                <section class="price-features">
-                    <h3>Funcionalidades incluidas en el plan básico</h3>
+                <div class="soon">
+                    <h3>Próximamente</h3>
                     <ul>
-                        <li>Hasta 3 usuarios</li>
-                        <li>Capacidad de hasta 100 espacios</li>
-                        <li>Software de parqueadero en la nube</li>
-                        <li>Facturación automática</li>
+                        <li><strong>ParqueApp Reservas:</strong> reservas de parqueo para empresas.</li>
+                        <li><strong>App móvil:</strong> control remoto desde tu teléfono.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facturación electrónica -->
+        <section class="block" id="facturacion-electronica">
+            <div class="block-inner">
+                <header class="block-head">
+                    <p class="eyebrow">Facturación electrónica</p>
+                    <h2>Factura electrónica para parqueaderos, sin salir del sistema</h2>
+                    <p class="lead">
+                        Cobra, factura y entrega el documento desde la misma pantalla. Sin programas
+                        adicionales, sin digitar los datos dos veces y con validación ante la DIAN.
+                    </p>
+                </header>
+
+                <ol class="steps">
+                    <li>
+                        <span class="step-n">01</span>
+                        <h3>Cobra el vehículo</h3>
+                        <p>Registras la salida y el cobro como siempre.</p>
+                    </li>
+                    <li>
+                        <span class="step-n">02</span>
+                        <h3>Pide la factura</h3>
+                        <p>Desde el historial, abres el cobro y capturas los datos del cliente.</p>
+                    </li>
+                    <li>
+                        <span class="step-n">03</span>
+                        <h3>Validación DIAN</h3>
+                        <p>El documento se valida ante la DIAN y ves su estado en el listado.</p>
+                    </li>
+                    <li>
+                        <span class="step-n">04</span>
+                        <h3>Entrega al cliente</h3>
+                        <p>Descarga el PDF o envíalo por correo, también más adelante.</p>
+                    </li>
+                </ol>
+
+                <div class="rows">
+                    <article class="row">
+                        <h3>Desde el cobro, sin doble digitación</h3>
+                        <p>
+                            La factura electrónica sale del mismo cobro que ya registraste: valor, fecha y
+                            detalle del servicio quedan ligados al documento.
+                        </p>
+                    </article>
+                    <article class="row">
+                        <h3>Datos completos del cliente</h3>
+                        <p>
+                            Cédula, NIT, pasaporte u otro documento; persona natural o jurídica,
+                            responsabilidad tributaria, forma y método de pago.
+                        </p>
+                    </article>
+                    <article class="row">
+                        <h3>IVA según tu perfil tributario</h3>
+                        <p>
+                            Configura si tu parqueadero es responsable de IVA y la tarifa aplicable, definida
+                            con tu contador. El sistema desglosa el valor neto del total cobrado.
+                        </p>
+                    </article>
+                    <article class="row">
+                        <h3>Control de estados</h3>
+                        <p>
+                            Listado con filtros por número, cliente, identificación, fechas y estado.
+                            Identifica de inmediato qué está validado y qué está pendiente.
+                        </p>
+                    </article>
+                    <article class="row">
+                        <h3>PDF y envío por correo</h3>
+                        <p>
+                            Descarga el PDF o envía la factura al correo del cliente desde el sistema,
+                            las veces que haga falta.
+                        </p>
+                    </article>
+                    <article class="row">
+                        <h3>Pensado para la operación</h3>
+                        <p>
+                            Facturas solo cuando el cliente la pide. Los cobros normales siguen con tu
+                            tiquete de siempre y no gastan documentos de tu plan.
+                        </p>
+                    </article>
+                </div>
+
+                <p class="cta-line">
+                    <a class="btn btn-dark"
+                        href="https://api.whatsapp.com/send?phone=573123784741&text=Hola%2C%20me%20interesa%20la%20facturaci%C3%B3n%20electr%C3%B3nica%20de%20ParqueApp%20para%20mi%20parqueadero."
+                        target="_blank" rel="noopener">Consultar por facturación electrónica</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Precios -->
+        <section class="block" id="precios">
+            <div class="block-inner">
+                <header class="block-head">
+                    <p class="eyebrow">Precios</p>
+                    <h2>Precios claros del software de parqueadero</h2>
+                    <p class="lead">
+                        Cinco planes en pesos colombianos. Sin costos ocultos, sin permanencia mínima y
+                        con vehículos, entradas y salidas ilimitados en todos. Solo se limitan los documentos de
+                        facturación electrónica.
+                    </p>
+                </header>
+
+                <table class="plans">
+                    <caption class="sr-only">Planes y precios de ParqueApp en pesos colombianos</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Plan</th>
+                            <th scope="col">Incluye</th>
+                            <th scope="col" class="num">Mensual</th>
+                            <th scope="col" class="num">Anual</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr class="group"><th colspan="4" scope="colgroup">Sin facturación electrónica</th></tr>
+                        <tr>
+                            <th scope="row">Básico</th>
+                            <td>3 usuarios y hasta 100 espacios</td>
+                            <td class="num" data-label="Mensual">$49.900</td>
+                            <td class="num" data-label="Anual">$499.000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Estándar</th>
+                            <td>Usuarios y espacios ilimitados</td>
+                            <td class="num" data-label="Mensual">$69.900</td>
+                            <td class="num" data-label="Anual">$699.000</td>
+                        </tr>
+                    </tbody>
+
+                    <tbody>
+                        <tr class="group"><th colspan="4" scope="colgroup">Con facturación electrónica (incluye todo el plan Estándar)</th></tr>
+                        <tr>
+                            <th scope="row">FE 300</th>
+                            <td>300 documentos electrónicos al mes</td>
+                            <td class="num" data-label="Mensual">$89.900</td>
+                            <td class="num" data-label="Anual">$899.000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">FE 1.000</th>
+                            <td>1.000 documentos electrónicos al mes</td>
+                            <td class="num" data-label="Mensual">$139.900</td>
+                            <td class="num" data-label="Anual">$1.399.000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">FE 3.000</th>
+                            <td>3.000 documentos electrónicos al mes</td>
+                            <td class="num" data-label="Mensual">$269.900</td>
+                            <td class="num" data-label="Anual">$2.699.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <ul class="notes">
+                    <li><strong>Plan anual:</strong> pagas 10 meses y usas 12 (16,7 % de descuento).</li>
+                    <li><strong>Documento adicional:</strong> $80 COP por cada factura electrónica por encima de tu plan.</li>
+                    <li><strong>Sin límite</strong> de vehículos, entradas ni salidas en ningún plan.</li>
+                </ul>
+
+                <div class="included">
+                    <h3>Incluido en todos los planes</h3>
+                    <ul>
+                        <li>Software en la nube, desde cualquier dispositivo</li>
+                        <li>Tarifas configurables: hora, fracción, día y mensualidad</li>
+                        <li>Estadías prolongadas y horario diurno y nocturno</li>
+                        <li>Tiquetes con código de barras</li>
+                        <li>Convenios y códigos promocionales</li>
                         <li>Reportes por fechas</li>
-                        <li>Configuración de convenios</li>
-                        <li>Tarifas de parqueadero configurables</li>
+                        <li>Vehículos mensuales y suscripciones</li>
+                        <li>Soporte directo por WhatsApp y correo</li>
                     </ul>
-                </section>
+                </div>
 
-                <a 
-                    href="https://api.whatsapp.com/send?phone=573123784741&text=Hola,%20me%20interesaría%20el%20cotizar%20una%20suscripción%20para%20mi%20parqueadero%20con%20ParqueApp." 
-                    rel="noopener" 
-                    target="_blank"
-                    class="price-btn"
-                    role="button"
-                    aria-label="Solicitar cotización del software de parqueaderos ParqueApp"
-                >
-                    Solicitar cotización
-                </a>
-
-            </article>
+                <p class="cta-line">
+                    <a class="btn btn-dark"
+                        href="https://api.whatsapp.com/send?phone=573123784741&text=Hola%2C%20me%20interesa%20cotizar%20una%20suscripci%C3%B3n%20para%20mi%20parqueadero%20con%20ParqueApp."
+                        target="_blank" rel="noopener">Solicitar cotización</a>
+                    <a class="link-dark" href="mailto:info@parqueapp.com?subject=Cotizaci%C3%B3n%20ParqueApp">o escríbenos a info@parqueapp.com</a>
+                </p>
+            </div>
         </section>
-    </main>
 
-    <main class="main" >
-        <section class="about-section" id="nosotros">
-            <article class="about-article">
-
-                <header class="about-header">
-                    <h2>Sobre ParqueApp</h2>
-                    <p>
-                        Software de parqueaderos creado en Colombia para digitalizar y simplificar
-                        la gestión de estacionamientos públicos y privados.
-                    </p>
+        <!-- Preguntas frecuentes -->
+        <section class="block" id="preguntas">
+            <div class="block-inner narrow">
+                <header class="block-head">
+                    <p class="eyebrow">Preguntas frecuentes</p>
+                    <h2>Dudas comunes sobre precios y facturación electrónica</h2>
                 </header>
 
-                <div class="about-content">
-                    <div class="about-text">
+                <div class="faq">
+                    <details>
+                        <summary>¿Mi parqueadero está obligado a facturar electrónicamente?</summary>
                         <p>
-                            ParqueApp nace a partir de una necesidad real detectada en la operación
-                            diaria de parqueaderos: sistemas complejos, procesos manuales y
-                            herramientas poco accesibles para administradores con baja experiencia digital.
+                            Depende de tu régimen y de tu situación tributaria. Consúltalo con tu contador.
+                            ParqueApp te da la herramienta para emitir factura electrónica cuando la necesites.
                         </p>
-
+                    </details>
+                    <details>
+                        <summary>¿Qué cuenta como un documento de facturación electrónica?</summary>
                         <p>
-                            Diseñamos una plataforma de parqueadero intuitiva, eficiente y confiable,
-                            enfocada en facilitar el control vehicular, la facturación y la
-                            administración del estacionamiento sin fricciones técnicas.
+                            Cada factura electrónica que emites cuenta como un documento. Los planes con
+                            facturación electrónica incluyen 300, 1.000 o 3.000 documentos al mes.
                         </p>
-
+                    </details>
+                    <details>
+                        <summary>¿Qué pasa si emito más documentos de los que incluye mi plan?</summary>
                         <p>
-                            Nuestro origen en Popayán, Cauca, una ciudad con bajo nivel de
-                            digitalización en este sector, nos permitió validar que el cambio desde
-                            el manejo tradicional con talonarios y registros manuales hacia un
-                            software en la nube es posible, rentable y sostenible.
+                            Cada documento adicional cuesta $80 COP. También puedes pasar a un plan con más
+                            documentos.
                         </p>
-
+                    </details>
+                    <details>
+                        <summary>¿Hay límite de vehículos, entradas o salidas?</summary>
                         <p>
-                            En ParqueApp priorizamos la comunicación directa con nuestros clientes,
-                            la mejora continua del sistema y el uso de tecnologías actualizadas para
-                            garantizar una experiencia estable y segura en cada parqueadero.
+                            No. Los vehículos, las entradas y las salidas son ilimitados en todos los planes.
+                            Solo se limitan los documentos de facturación electrónica.
                         </p>
-                    </div>
-
-                    <div class="about-visual">
-                        <img 
-                            src="images/people.svg"
-                            alt="Equipo desarrollador del software de parqueaderos ParqueApp"
-                        >
-                    </div>
+                    </details>
+                    <details>
+                        <summary>¿Cuánto ahorro con el plan anual?</summary>
+                        <p>El plan anual equivale a 10 meses: pagas 10 y usas 12, un descuento de 16,7 %.</p>
+                    </details>
+                    <details>
+                        <summary>¿Necesito instalar algo?</summary>
+                        <p>
+                            No. ParqueApp funciona en la nube desde el navegador, en computador, tablet o celular.
+                        </p>
+                    </details>
                 </div>
-            </article>
+            </div>
         </section>
 
-        <footer class="footer-section" id="contacto">
-            <article class="footer-article">
+        <!-- Nosotros -->
+        <section class="block" id="nosotros">
+            <div class="block-inner narrow">
+                <header class="block-head">
+                    <p class="eyebrow">Nosotros</p>
+                    <h2>Software de parqueaderos hecho en Colombia</h2>
+                </header>
 
-                <div class="footer-brand">
-                    <h3>ParqueApp</h3>
+                <div class="prose">
                     <p>
-                        Software de parqueaderos en la nube para la gestión eficiente de
-                        estacionamientos en Colombia.
+                        ParqueApp nace de una necesidad real en la operación diaria de los parqueaderos:
+                        sistemas complejos, procesos manuales y herramientas poco accesibles para
+                        administradores con poca experiencia digital.
+                    </p>
+                    <p>
+                        Diseñamos una plataforma intuitiva, eficiente y confiable para el control vehicular,
+                        el cobro, la facturación electrónica y la administración del estacionamiento, sin
+                        fricciones técnicas.
+                    </p>
+                    <p>
+                        Nuestro origen está en Popayán, Cauca, donde validamos que pasar de talonarios y
+                        registros manuales a un software en la nube es posible, rentable y sostenible.
+                    </p>
+                    <p>
+                        Priorizamos la comunicación directa con cada cliente y la mejora continua del
+                        sistema.
                     </p>
                 </div>
-
-                <div class="footer-contact">
-                    <h4>Contacto</h4>
-                    <ul>
-                        <li>Email: <a href="mailto:dm31284@gmail.com">dm31284@gmail.com</a></li>
-                        <li>Teléfono: <a href="tel:+573123784741">+57 312 265 6289</a></li>
-                        <li>Sitio web: <a href="https://www.parqueapp.com">www.parqueapp.com</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-legal">
-                    <p>
-                        © ParqueApp — Software de parqueaderos en Colombia.
-                        Todos los derechos reservados.
-                    </p>
-                </div>
-
-            </article>
-        </footer>
-
+            </div>
+        </section>
     </main>
+
+    <footer class="site-footer" id="contacto">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <h2>ParqueApp</h2>
+                <p>
+                    Software de parqueadero con facturación electrónica para Colombia.
+                </p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contacto</h3>
+                <ul>
+                    <li><a href="mailto:info@parqueapp.com">info@parqueapp.com</a></li>
+                    <li><a href="tel:+573123784741">+57 312 378 4741</a></li>
+                    <li><a href="https://api.whatsapp.com/send?phone=573123784741" target="_blank" rel="noopener">WhatsApp</a></li>
+                    <li><a href="https://parqueapp.com">parqueapp.com</a></li>
+                </ul>
+            </div>
+
+            <p class="footer-legal">
+                © 2026 ParqueApp. Popayán, Cauca, Colombia. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
 
     <script>
-    const toggle = document.querySelector('.menu-toggle');
-    const menu = document.querySelector('.appbar-menu');
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('.nav-menu');
 
-    toggle.addEventListener('click', () => {
-        const isOpen = menu.classList.toggle('open');
-        toggle.classList.toggle('active');
-        toggle.setAttribute('aria-expanded', isOpen);
-    });
-
-    document.querySelectorAll('.appbar-menu a').forEach(link => {
-        link.addEventListener('click', () => {
-            menu.classList.remove('open');
-            toggle.classList.remove('active');
-            toggle.setAttribute('aria-expanded', 'false');
+        toggle.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('open');
+            toggle.classList.toggle('active');
+            toggle.setAttribute('aria-expanded', String(isOpen));
         });
-    });
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('open');
+                toggle.classList.remove('active');
+                toggle.setAttribute('aria-expanded', 'false');
+            });
+        });
     </script>
 </body>
+
 </html>
